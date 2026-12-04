@@ -364,10 +364,10 @@
     "iso_week": "2026-W48"
   },
   {
-    "date_utc": "2026-12-03",
-    "timestamp_utc": "2026-12-03T11:14:16+00:00",
-    "score": 36.6,
-    "rating": "fear",
+    "date_utc": "2026-12-04",
+    "timestamp_utc": "2026-12-04T01:00:00+00:00",
+    "score": 47.114286,
+    "rating": "neutral",
     "iso_week": "2026-W49"
   }
 ]
