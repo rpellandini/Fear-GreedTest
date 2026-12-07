@@ -358,9 +358,16 @@
   },
   {
     "date_utc": "2026-12-04",
-    "timestamp_utc": "2026-12-04T23:59:54+00:00",
-    "score": 39.828571,
+    "timestamp_utc": "2026-12-04T00:00:00+00:00",
+    "score": 33.657143,
     "rating": "fear",
     "iso_week": "2026-W49"
+  },
+  {
+    "date_utc": "2026-12-07",
+    "timestamp_utc": "2026-12-07T21:37:39+00:00",
+    "score": 31.971429,
+    "rating": "fear",
+    "iso_week": "2026-W50"
   }
 ]
