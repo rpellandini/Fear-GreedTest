@@ -1,11 +1,5 @@
 [
   {
-    "date_utc": "2025-12-10",
-    "timestamp_utc": "2025-12-10T00:00:00+00:00",
-    "score": 36.371429,
-    "rating": "fear"
-  },
-  {
     "date_utc": "2025-12-11",
     "timestamp_utc": "2025-12-11T00:00:00+00:00",
     "score": 43.742857,
@@ -1502,13 +1496,13 @@
   {
     "date_utc": "2026-12-09",
     "timestamp_utc": "2026-12-09T00:00:00+00:00",
-    "score": 28.828571,
+    "score": 27.914286,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-10",
-    "timestamp_utc": "2026-12-10T09:12:31+00:00",
-    "score": 28.828571,
-    "rating": "fear"
+    "timestamp_utc": "2026-12-10T23:59:49+00:00",
+    "score": 24.114286,
+    "rating": "extreme fear"
   }
 ]
