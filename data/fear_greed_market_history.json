@@ -1496,13 +1496,19 @@
   {
     "date_utc": "2026-12-11",
     "timestamp_utc": "2026-12-11T00:00:00+00:00",
-    "score": 28.142857,
+    "score": 27.8,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-14",
-    "timestamp_utc": "2026-12-14T13:39:01+00:00",
-    "score": 28.142857,
-    "rating": "fear"
+    "timestamp_utc": "2026-12-14T00:00:00+00:00",
+    "score": 23.8,
+    "rating": "extreme fear"
+  },
+  {
+    "date_utc": "2026-12-15",
+    "timestamp_utc": "2026-12-15T11:05:46+00:00",
+    "score": 23.8,
+    "rating": "extreme fear"
   }
 ]
