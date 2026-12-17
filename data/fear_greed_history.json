@@ -2638,5 +2638,10 @@
     "timestamp_utc": "2026-12-16T23:25:51.249540+00:00",
     "score": 22.5714285714286,
     "rating": "extreme fear"
+  },
+  {
+    "timestamp_utc": "2026-12-17T12:58:03.150419+00:00",
+    "score": 26.2,
+    "rating": "fear"
   }
 ]
