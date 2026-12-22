@@ -1262,37 +1262,37 @@
   {
     "date_utc": "2026-10-26",
     "timestamp_utc": "2026-10-26T00:00:00+00:00",
-    "score": 29.828571,
-    "rating": "fear"
+    "score": 20.985714,
+    "rating": "extreme fear"
   },
   {
     "date_utc": "2026-10-27",
     "timestamp_utc": "2026-10-27T00:00:00+00:00",
-    "score": 32.885714,
+    "score": 31.2,
     "rating": "fear"
   },
   {
     "date_utc": "2026-10-28",
     "timestamp_utc": "2026-10-28T00:00:00+00:00",
-    "score": 34.4,
+    "score": 34.114286,
     "rating": "fear"
   },
   {
     "date_utc": "2026-10-29",
     "timestamp_utc": "2026-10-29T00:00:00+00:00",
-    "score": 30.767227,
+    "score": 30.338655,
     "rating": "fear"
   },
   {
     "date_utc": "2026-10-30",
     "timestamp_utc": "2026-10-30T00:00:00+00:00",
-    "score": 26.319328,
+    "score": 27.719328,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-02",
     "timestamp_utc": "2026-11-02T00:00:00+00:00",
-    "score": 19.391718,
+    "score": 19.534576,
     "rating": "extreme fear"
   },
   {
@@ -1304,7 +1304,7 @@
   {
     "date_utc": "2026-11-04",
     "timestamp_utc": "2026-11-04T00:00:00+00:00",
-    "score": 34.171429,
+    "score": 34.257143,
     "rating": "fear"
   },
   {
@@ -1322,25 +1322,25 @@
   {
     "date_utc": "2026-11-09",
     "timestamp_utc": "2026-11-09T00:00:00+00:00",
-    "score": 31.514286,
+    "score": 31.6,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-10",
     "timestamp_utc": "2026-11-10T00:00:00+00:00",
-    "score": 37.371429,
+    "score": 37.457143,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-11",
     "timestamp_utc": "2026-11-11T00:00:00+00:00",
-    "score": 35.942857,
+    "score": 36.0,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-12",
     "timestamp_utc": "2026-11-12T00:00:00+00:00",
-    "score": 40.342857,
+    "score": 40.457143,
     "rating": "fear"
   },
   {
@@ -1352,25 +1352,25 @@
   {
     "date_utc": "2026-11-16",
     "timestamp_utc": "2026-11-16T00:00:00+00:00",
-    "score": 31.067319,
+    "score": 31.09589,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-17",
     "timestamp_utc": "2026-11-17T00:00:00+00:00",
-    "score": 25.950579,
+    "score": 26.036293,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-18",
     "timestamp_utc": "2026-11-18T00:00:00+00:00",
-    "score": 29.885714,
+    "score": 30.028571,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-19",
     "timestamp_utc": "2026-11-19T00:00:00+00:00",
-    "score": 15.867669,
+    "score": 16.010526,
     "rating": "extreme fear"
   },
   {
@@ -1382,19 +1382,19 @@
   {
     "date_utc": "2026-11-23",
     "timestamp_utc": "2026-11-23T00:00:00+00:00",
-    "score": 14.880586,
+    "score": 14.937729,
     "rating": "extreme fear"
   },
   {
     "date_utc": "2026-11-24",
     "timestamp_utc": "2026-11-24T00:00:00+00:00",
-    "score": 10.961302,
+    "score": 10.989873,
     "rating": "extreme fear"
   },
   {
     "date_utc": "2026-11-25",
     "timestamp_utc": "2026-11-25T00:00:00+00:00",
-    "score": 20.914286,
+    "score": 20.885714,
     "rating": "extreme fear"
   },
   {
@@ -1406,49 +1406,49 @@
   {
     "date_utc": "2026-11-27",
     "timestamp_utc": "2026-11-27T00:00:00+00:00",
-    "score": 29.457143,
+    "score": 29.485714,
     "rating": "fear"
   },
   {
     "date_utc": "2026-11-30",
     "timestamp_utc": "2026-11-30T00:00:00+00:00",
-    "score": 30.028571,
+    "score": 30.114286,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-01",
     "timestamp_utc": "2026-12-01T00:00:00+00:00",
-    "score": 32.457143,
+    "score": 32.4,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-02",
     "timestamp_utc": "2026-12-02T00:00:00+00:00",
-    "score": 43.2,
+    "score": 43.171429,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-03",
     "timestamp_utc": "2026-12-03T00:00:00+00:00",
-    "score": 41.942857,
+    "score": 42.0,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-04",
     "timestamp_utc": "2026-12-04T00:00:00+00:00",
-    "score": 33.657143,
+    "score": 33.714286,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-07",
     "timestamp_utc": "2026-12-07T00:00:00+00:00",
-    "score": 31.285714,
+    "score": 31.428571,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-08",
     "timestamp_utc": "2026-12-08T00:00:00+00:00",
-    "score": 29.285714,
+    "score": 29.314286,
     "rating": "fear"
   },
   {
@@ -1460,19 +1460,19 @@
   {
     "date_utc": "2026-12-10",
     "timestamp_utc": "2026-12-10T00:00:00+00:00",
-    "score": 24.485714,
+    "score": 24.571429,
     "rating": "extreme fear"
   },
   {
     "date_utc": "2026-12-11",
     "timestamp_utc": "2026-12-11T00:00:00+00:00",
-    "score": 27.8,
+    "score": 27.885714,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-14",
     "timestamp_utc": "2026-12-14T00:00:00+00:00",
-    "score": 25.771429,
+    "score": 25.828571,
     "rating": "fear"
   },
   {
@@ -1484,13 +1484,13 @@
   {
     "date_utc": "2026-12-16",
     "timestamp_utc": "2026-12-16T00:00:00+00:00",
-    "score": 28.2,
+    "score": 28.257143,
     "rating": "fear"
   },
   {
     "date_utc": "2026-12-17",
     "timestamp_utc": "2026-12-17T00:00:00+00:00",
-    "score": 37.4,
+    "score": 37.428571,
     "rating": "fear"
   },
   {
@@ -1501,7 +1501,7 @@
   },
   {
     "date_utc": "2026-12-21",
-    "timestamp_utc": "2026-12-21T22:17:16+00:00",
+    "timestamp_utc": "2026-12-21T23:59:53+00:00",
     "score": 40.142857,
     "rating": "fear"
   }
