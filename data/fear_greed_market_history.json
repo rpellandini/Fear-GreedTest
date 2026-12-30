@@ -1,11 +1,5 @@
 [
   {
-    "date_utc": "2025-12-29",
-    "timestamp_utc": "2025-12-29T00:00:00+00:00",
-    "score": 47.885714,
-    "rating": "neutral"
-  },
-  {
     "date_utc": "2025-12-30",
     "timestamp_utc": "2025-12-30T00:00:00+00:00",
     "score": 46.114286,
@@ -1507,8 +1501,14 @@
   },
   {
     "date_utc": "2026-12-29",
-    "timestamp_utc": "2026-12-29T23:14:34+00:00",
-    "score": 49.171429,
+    "timestamp_utc": "2026-12-29T00:00:00+00:00",
+    "score": 49.142857,
+    "rating": "neutral"
+  },
+  {
+    "date_utc": "2026-12-30",
+    "timestamp_utc": "2026-12-30T01:00:00+00:00",
+    "score": 49.142857,
     "rating": "neutral"
   }
 ]
