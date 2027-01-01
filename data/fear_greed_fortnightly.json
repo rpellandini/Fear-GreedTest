@@ -182,9 +182,9 @@
     "fortnight": "2026-F26"
   },
   {
-    "date_utc": "2026-12-31",
-    "timestamp_utc": "2026-12-31T23:59:57+00:00",
-    "score": 40.771429,
+    "date_utc": "2027-01-01",
+    "timestamp_utc": "2027-01-01T01:00:00+00:00",
+    "score": 40.685714,
     "rating": "fear",
     "fortnight": "2026-F27"
   }
